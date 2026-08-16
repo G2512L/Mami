@@ -1,0 +1,276 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Love+Ya+Like+A+Sister&display=swap');
+@keyframes pulse{
+    0%{
+        transform: scale(1);
+    }
+    50%{
+        transform: scale(1.007);
+    }
+    100%{
+        transform: scale(1);
+    }
+}
+
+@keyframes fadeIn{
+    0%{
+        opacity: 0;
+    }
+    50%{
+        opacity: 0.5;
+    }
+    100%{
+        opacity: 1;
+    }
+}
+
+*{
+    box-sizing: border-box;
+    font-family: "Love Ya Like A Sister", cursive;
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+    --color-1:#0B3954;
+    --color-2:#FCAB96;
+    --color-3:#775565;
+    --color-4:#C47D8F;
+    --color-5:#D39CB3;
+    --color-6:#D8BFDD;
+    --container-color: #D8BFDD;
+}
+
+/*Body*/
+body{
+
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: var(--color-6);
+}
+
+/*Container*/
+.container{
+    width: 90%;
+    min-height: 90%;
+    background-color: white;
+    border-radius: 1rem;
+    padding: 0.4rem;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.6);
+    animation: pulse 2s infinite;
+}
+.container h2{
+    color: var(--color-3);
+    font-size: 2rem;
+}
+
+.container h1{
+    color: var(--color-1);
+}
+
+/*header - de - para - Container*/
+.container header{
+    font-size: 2.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.de-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.de-container p{
+    font-size: 1.4rem;
+    font-weight: 400;
+    margin-left: 0.4rem;
+}
+
+.para-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.6rem;
+}
+
+.para-container p{
+
+    font-size: 1.4rem;
+    font-weight: 400;
+    margin-left: 0.4rem;
+}
+
+/*Info*/
+
+.info-container p{
+    font-size: 1.2rem;
+    font-weight: 400;
+    margin-bottom: 0.6rem;
+    text-align: justify;
+}
+
+/*Buttons*/
+.btns{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btns .btn-container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btns a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 20%;
+}
+
+.btns a img{
+    width: 100%;
+}
+
+/*Container - 2*/
+#container-2{
+    opacity: 0;
+}
+
+.img-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    height: 25rem;
+}
+
+#container-2 .img-container #img-1{
+    transform: rotate(-8deg);
+}
+
+#container-2 .img-container #img-2{
+    transform: rotate(15deg);
+}
+
+#container-2 .img-container #img-3{
+    transform: rotate(-13deg);
+}
+
+#container-2 .img-container #img-4{
+    transform: rotate(10deg);
+}
+
+#container-2 .img-container #img-5{
+    transform: rotate(10deg);
+}
+
+#container-2 .img-container #img-6{
+    transform: rotate(12deg);
+}
+
+#container-2 .img-container #img-7{
+    transform: rotate(-15deg);
+}
+
+/*Video*/
+.videos-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20rem;
+}
+
+.videos-container video{
+    border-radius: 1rem;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+}
+
+/*Despedida*/
+.despedida-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.despedida-container .corazon-rojo{
+    width: 10rem;
+}
+
+/*Responsive*/
+@media (max-width: 780px){
+    body{
+        align-items: flex-start;
+        padding: 1rem;
+        height: auto;
+    }
+
+    .container{
+        width: 100%;
+        min-height: auto;
+        border-radius: 1rem;
+        padding: 1rem;
+        box-shadow: none;
+    }
+
+    .container h1{
+        font-size: 2rem;
+    }
+
+    .container h2,
+    .info-container p,
+    .de-container p,
+    .para-container p{
+        font-size: 1.1rem;
+    }
+
+    .btns a{
+        width: 50%;
+    }
+
+    .img-container{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+        height: auto;
+    }
+
+    .img-container figure{
+        width: 45%;
+        min-width: 140px;
+        margin: 0;
+    }
+
+    .img-container img{
+        width: 100%;
+        height: auto;
+    }
+
+    .videos-container{
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .videos-container video{
+        width: 100%;
+        max-width: 100%;
+    }
+    
+    .container header h1{
+        font-size: 2rem;
+        text-align: center;
+    }
+
+}
